@@ -1,0 +1,4 @@
+interface:
+  display_name: "PTOAS Debug Harness"
+  short_description: "Generate PTOAS debug harness artifacts"
+  default_prompt: "Use $ptoas-debug-harness to turn a .pto case into a TPRINT-instrumented kernel.cpp plus launch.cpp, main.cpp, and a text or numpy reference."
